@@ -106,3 +106,5 @@ During the first production deploy, the deploy script passed a secret key as a c
 ### Skills this demonstrates
 
 Product discovery with a design partner · Ruthless MVP scoping · Decision logs and roadmap governance · Multi-tenant SaaS and trust/privacy by design · Directing AI coding agents with context, guardrails and review · Incident handling · Stakeholder management (CEO, homeowner, site engineer)
+
+*Contact: [LinkedIn](https://www.linkedin.com/in/sreeram-eachambadi)*
